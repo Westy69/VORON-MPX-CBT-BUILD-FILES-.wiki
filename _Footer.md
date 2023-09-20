@@ -1,0 +1,2 @@
+[- Check out Westy's Voron Build Series](https://studio.youtube.com/playlist/PLqagIrU4ukVAN_cfOpWEATV7L-7VvFM-u/edit)
+[- Check out Westy's Voron Troubshooting and other add on Voron related videos here! - Enjoy](https://studio.youtube.com/playlist/PLqagIrU4ukVAuSUBiiLd7J1GfxdwoYBbz/edit)
